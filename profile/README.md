@@ -15,8 +15,6 @@ Recruiting teams can research professional profiles and prepare candidate shortl
 - [Workflow tutorials](https://graviola.dev/blog)
 - [Product comparisons](https://graviola.dev/compare)
 
-## Contato / Contact
+## Contact
 
 **Toni** — [toni@graviola.dev](mailto:toni@graviola.dev)
-
-A Heuv Technologies desenvolve produtos baseados em dados. O Graviola é um dos nossos produtos.
